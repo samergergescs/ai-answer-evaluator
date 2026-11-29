@@ -1,0 +1,18 @@
+{
+  "question": "Why does the Arab Spring matter for Egypt's modern history?",
+  "reference_answer": "The Arab Spring matters because the 2011 uprising ended decades of single-rule government in Egypt, showed that mass peaceful protest could reshape politics, and opened a national debate about rights, jobs and dignity whose effects still shape Egyptian life today.",
+  "candidates": [
+    {
+      "model": "model-a",
+      "answer": "The Arab Spring mattered because the 2011 protests ended decades of single-rule government and proved peaceful mass protest could reshape politics, starting a lasting debate about rights and dignity."
+    },
+    {
+      "model": "model-b",
+      "answer": "It was a series of protests that happened in 2011 in several Arab countries including Egypt, Tunisia and Libya."
+    },
+    {
+      "model": "model-c",
+      "answer": "Egypt is a country in North Africa with a very long history that includes the pharaohs, the pyramids and the Nile river."
+    }
+  ]
+}
